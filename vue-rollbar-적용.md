@@ -1,5 +1,5 @@
 처음에 node.js 설치   
-npm install -g @vue-cli 입력  
+npm install -g @vue/cli 입력  
 프로젝트 만들 폴더로 가서  
 vue create 프로젝트이름(폴더 생성)  
 cd 프로젝트이름 (폴더 이동)   
