@@ -1,3 +1,8 @@
+## 마이크로서비스 아키텍처(MSA). 서비스 개발팀 이야기
+https://kihoonkim.github.io/2018/03/25/Microservices%20Architecture/first-msa-retro/
+
+## "마이크로서비스는 답이 아니었다".. 세그먼트가 모놀리틱으로 돌아온 이유
+
 https://multicloud.tistory.com/68?category=705537
 
 데이터 스타트업 세그먼트(Segment) 역시 오래된 인프라스트럭처로 인한 문제 때문에 마이크로서비스(microservice)로 눈을 돌렸다. 하지만 곧 단일 구조(monolithic) 아키텍처로 돌아오지 않으면 해결할 수 없는 복잡한 문제가 있다는 것을 깨달았다.
